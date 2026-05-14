@@ -144,7 +144,8 @@ func milestoneDM(login string, elapsed time.Duration) string {
 func autoLogoutDM(login string, elapsed time.Duration) string {
 	return fmt.Sprintf(
 		"S21 rejected your stored credentials for %s. I've logged you out (login %q). "+
-			"Run /login again once you have a working password.",
+			"Run /login any time to start them up again. "+
+			"Any API keys you minted are unaffected.",
 		formatDuration(elapsed), login)
 }
 
